@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi I'm Gayathri Sukuri
 
-<!--
-**gayathrisukuri11/gayathrisukuri11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Data Analyst specializing in Python, SQL, and Power BI, focused on building end-to-end solutions from data cleaning and modeling to clear, decision-ready dashboards and basic AI-driven insights. 🔍📊
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Programming: Python (Pandas, NumPy, scikit-learn), SQL  
+- BI & Reporting: Power BI, Excel  
+- Analytics: Data Cleaning, Exploratory Data Analysis (EDA), Statistical Analysis  
+- AI & ML: Basic machine learning and AI techniques for classification, prediction, and pattern detection  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects (Overview)
+- Data analytics projects demonstrating data cleaning, EDA, and KPI reporting  
+- Dashboards showcasing interactive visualizations and business insights  
+- Machine learning and basic AI notebooks focused on building and evaluating predictive models  
+
+## 📌 What this profile includes
+- Data analytics and visualization work  
+- Machine learning and basic AI experiments  
+- Supporting files and resources related to analytics projects  
+
